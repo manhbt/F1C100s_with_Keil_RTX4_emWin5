@@ -125,6 +125,11 @@ void pwm_f1c100s_set_duty(pwm_t* pwm, int32_t duty)
   pwm_f1c100s_config(pwm, duty, pwm->period, pwm->polarity);
 }
 
+int32_t pwm_f1c100s_get_duty(pwm_t* pwm) 
+{
+	return pwm->duty;
+}
+
 void pwm_f1c100s_enable(pwm_t* pwm)
 {
   uint32_t ctrl;

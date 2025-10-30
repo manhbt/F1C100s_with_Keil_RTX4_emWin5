@@ -22,7 +22,7 @@ typedef struct {
 int32_t pwm_f1c100s_init(pwm_t* pwm);
 void pwm_f1c100s_config(pwm_t* pwm, int32_t duty, int32_t period, int32_t polarity);
 void pwm_f1c100s_set_duty(pwm_t* pwm, int32_t duty);
-inline int32_t pwm_f1c100s_get_duty(pwm_t* pwm) {return pwm->duty;}
+int32_t pwm_f1c100s_get_duty(pwm_t* pwm);
 void pwm_f1c100s_enable(pwm_t* pwm);
 void pwm_f1c100s_disable(pwm_t* pwm);
 
