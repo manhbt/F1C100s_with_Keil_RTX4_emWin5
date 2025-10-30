@@ -100,6 +100,15 @@ static __task void __ThreadGUI(void)
 #if LV_USE_DEMO_MUSIC
   lv_demo_music();
 #endif
+	
+#if LV_USE_DEMO_BENCHMARK
+	lv_demo_benchmark();
+#endif
+	
+#if LV_USE_DEMO_STRESS
+	lv_demo_stress();
+#endif
+	
   while (true) {
     lv_task_handler();
     sys_delay(5);
